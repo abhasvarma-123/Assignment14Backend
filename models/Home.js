@@ -2,7 +2,7 @@
 const mongoose = require('mongoose');
 
 const homeSchema = new mongoose.Schema({
-  title: { type: String, default: "Home – Tarun Kannadas" },
+  title: { type: String, default: "Home – Abha S Varma" },
   
   heroSection: {
     heading: String,

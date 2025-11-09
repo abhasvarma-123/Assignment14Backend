@@ -4,7 +4,7 @@ const aboutSchema = new mongoose.Schema({
   // === SECTION 1: Basic Page Metadata ===
   pageTitle: {
     type: String,
-    default: "About – Tarun Kannadas"
+    default: "About – Abha S Varma"
   },
 
   // === SECTION 2: About Me ===
@@ -51,7 +51,7 @@ const aboutSchema = new mongoose.Schema({
     },
     developerName: {
       type: String,
-      default: "Tarun Kannadas"
+      default: "Abha S Varma"
     },
     quickLinks: {
       home: { type: String, default: "/" },
@@ -59,14 +59,14 @@ const aboutSchema = new mongoose.Schema({
       contact: { type: String, default: "/contact" }
     },
     socialLinks: {
-      github: { type: String, default: "https://github.com/tarun-kannadas" },
-      linkedin: { type: String, default: "https://linkedin.com/in/tarun-kannadas-69ba93240/" },
-      instagram: { type: String, default: "https://instagram.com/chikashidoto_2002" }
+      github: { type: String, default: "https://github.com/abhasvarma-123" },
+      linkedin: { type: String, default: "https://linkedin.com/in/abhasvarma/" },
+      instagram: { type: String, default: "https://instagram.com/abha_s_varma" }
     },
     contactDetails: {
-      email: { type: String, default: "tarunkannadas@gmail.com" },
-      phone: { type: String, default: "+91-9072160041" },
-      location: { type: String, default: "Kochi, India" }
+      email: { type: String, default: "abhasvarma@gmail.com" },
+      phone: { type: String, default: "+91-7025930683" },
+      location: { type: String, default: "Alappuzha, India" }
     }
   }
 });

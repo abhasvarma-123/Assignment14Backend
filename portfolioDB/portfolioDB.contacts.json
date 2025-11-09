@@ -99,30 +99,30 @@
     "socialLinks": [
       {
         "platform": "GitHub",
-        "url": "https://github.com/tarun-kannadas",
+        "url": "https://github.com/abhasvarma-123",
         "_id": {
           "$oid": "690a2e4c1c41d73535c466b7"
         }
       },
       {
         "platform": "LinkedIn",
-        "url": "https://linkedin.com/in/tarun-kannadas-69ba93240/",
+        "url": "https://linkedin.com/in/abhasvarma/",
         "_id": {
           "$oid": "690a2e4c1c41d73535c466b8"
         }
       },
       {
         "platform": "Instagram",
-        "url": "https://instagram.com/chikashidoto_2002",
+        "url": "https://instagram.com/abha_s_varma",
         "_id": {
           "$oid": "690a2e4c1c41d73535c466b9"
         }
       }
     ],
     "contactDetails": {
-      "email": "tarunkannadas@gmail.com",
-      "phone": "+91-9072160041",
-      "location": "Kochi, India"
+      "email": "abhasvarma@gmail.com",
+      "phone": "+91-7025930683",
+      "location": "Alappuzha, India"
     }
   },
   "__v": 0
